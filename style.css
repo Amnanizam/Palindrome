@@ -1,0 +1,36 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin:0;
+    padding:0;
+    height: 100%;
+    background-color: purple;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    margin-top: 200px;
+    width:400px;
+    height:250px;
+background-color: cadetblue;
+padding-top:5px;
+padding-left: 20px;
+border-radius: 30px;
+border:2px solid black;
+
+}
+.container input{
+    background-color: cadetblue;
+    border-radius: 20px;
+    border:2px solid black;
+}
+button{
+    margin-top: 10px;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: cadetblue;
+    align-items: center;
+    border:2px solid black;
+}
